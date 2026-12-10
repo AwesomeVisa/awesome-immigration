@@ -47,6 +47,7 @@ __This list is built to provide convenience for those who aim to immigrate to ot
 ### Misc
 
 - [Certified Immigrant Advisors (5-5)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/advisor.md) 🇦🇺🇨🇦🇳🇿🇬🇧🇺🇸
+- [China Abroad Guide](https://chinaabroadguide.com/) — Practical guides on China visas, expat living, banking, and EOR/hiring compliance. 🇨🇳
 
 ---
 
