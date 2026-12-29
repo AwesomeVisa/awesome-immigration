@@ -5,12 +5,17 @@
 #### [Permanent residents](https://immi.homeaffairs.gov.au/visas/permanent-resident)
 
 - Intro: You can become a permanent resident of Australia by applying for and being granted a permanent visa that allows you to remain in Australia indefinitely. The most common permanent visas include some skilled work and family visas.
+- Length of Stay: Indefinite
+- Last checked: 2026-11-25 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/permanent-residents/)
 
 ### Canada
 
-#### [Permanent residents](https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/pr-card/understand-pr-status.html)
+#### [Permanent residents](https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/status.html)
 
 - Intro: A permanent resident is someone who has been given permanent resident status by immigrating to Canada, but is not a Canadian citizen. Permanent residents are citizens of other countries.
+- Last checked: 2026-11-24 (official link)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/permanent-residents/)
 
 ### Denmark
 
@@ -54,10 +59,13 @@
   
 ### New Zealand
 
-#### [Permanent Resident Visa](https://www.immigration.govt.nz/new-zealand-visas/visas/visa/permanent-resident-visa)
+#### [Permanent Resident Visa](https://www.immigration.govt.nz/visas/permanent-resident-visa/)
 
 - Intro: You can apply for this visa if you have had a residence visa for more than 2 years. This visa allows you to travel in and out of New Zealand.
 - Time to get PR: 2 years
+- Length of Stay: Indefinite
+- Last checked: 2026-11-25 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/new-zealand/permanent-resident-visa/)
 
 ### Norway
 
@@ -68,9 +76,11 @@
 
 ### Singapore
 
-#### [Permanent Resident](https://www.ica.gov.sg/reside/PR/)
+#### [Permanent Resident](https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application#overview)
 
 - Intro: A PR refers to a foreigner who has been granted permanent residence status which allows him/her to reside in Singapore on a permanent basis.  PRs aged 15 years and above will be issued with the Singapore blue Identity Card (IC). A PR is required to have a valid Re-Entry Permit if he/she wishes to travel out and return to Singapore as a PR.
+- Last checked: 2026-11-25 (official link)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/permanent-resident/)
 
 ### Sweden
 
@@ -85,3 +95,6 @@
 
 - Intro: Indefinite leave to remain is how you settle in the UK. It’s also called ‘settlement’. It gives you the right to live, work and study here for as long as you like, and apply for benefits if you’re eligible. You can use it to apply for British citizenship. You must usually have lived and worked in the UK for 5 years. If you have a tier 1 visa, it can be 2 or 3 years. If you have an Innovator Founder or Global Talent visa, it can be 3 years.
 - Time to get PR: 5 years or 3 years
+- Length of Stay: Indefinite
+- Last checked: 2026-11-25 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/united-kingdom/indefinite-leave-to-remain/)

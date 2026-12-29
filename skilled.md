@@ -7,14 +7,18 @@
 - Intro: This visa is for invited workers and New Zealand citizens with skills we need, to live and work permanently anywhere in Australia.
 - Length of Stay: Permanently
 - [Point Calculator](https://immi.homeaffairs.gov.au/help-support/departmental-forms/online-forms/points-calculator)
-- Minimum Points: 65
+- Minimum Points: 65 points for the points-tested stream.
+- Last checked: 2026-11-25 (minimum points)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/skilled-independent-visa-subclass-189/)
 
 #### [Skilled Nominated visa (subclass 190)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190)
 
 - Intro: This visa lets nominated skilled workers live and work in Australia as permanent residents.
 - Length of Stay: Permanently
 - [Point Calculator](https://immi.homeaffairs.gov.au/help-support/departmental-forms/online-forms/points-calculator)
-- Minimum Points: 65
+- Minimum Points: 65 points
+- Last checked: 2026-11-25 (length of stay, minimum points)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/skilled-nominated-visa-subclass-190/)
 
 ### Canada
 
@@ -23,12 +27,16 @@
 - Intro: Immigrate as a skilled worker
 - Length of Stay: Permanently
 - [Point Calculator](https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool-immigration-express-entry.html)
-- Minimum Points: 67
+- Minimum Points: 67 points for Federal Skilled Worker eligibility. Express Entry invitation cutoffs vary by draw.
+- Last checked: 2026-11-24 (minimum points)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/express-entry/)
 
 #### [Quebec-selected skilled workers](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/quebec-skilled-workers.html)
 
 - Intro: Immigrate as a skilled worker in the province of Quebec
 - Length of Stay: Permanently
+- Last checked: 2026-11-24 (official link)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/quebec-selected-skilled-workers/)
 
 ### Denmark
 
@@ -161,8 +169,9 @@ Industry, who possess professional experience and technical skills.
 - Length of Stay: Indefinitely
 - Age Range: 55 or under
 - [Point Calculator](https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/)
-- Minimum Points: 100
-- 'Currently, we are only selecting EOIs with 160 points or above'
+- Minimum Points: 6 points for the Points-based pathway.
+- Last checked: 2026-11-23 (minimum points)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/new-zealand/skilled-migrant-category-resident-visa/)
 
 ### Norway
 
@@ -175,26 +184,37 @@ Industry, who possess professional experience and technical skills.
 
 #### [Employment Pass](https://www.mom.gov.sg/passes-and-permits/employment-pass)
 
-- Intro: The Employment Pass allows foreign professionals, managers and executives to work in Singapore. Candidates need to earn at least $5,000 a month and have acceptable qualifications.
-- Length of Stay: 2 year (new pass), 3 years (subsequent)
+- Intro: The Employment Pass allows foreign professionals, managers and executives to work in Singapore.
+- Length of Stay: Up to 2 years initially or 3 years on renewal. Eligible experienced tech professionals can get up to 5 years initially.
 - [Point Calculator](https://www.mom.gov.sg/eservices/services/employment-s-pass-self-assessment-tool)
+- Income Requirement: For new applications before 1 January 2027: from SGD 5,600 per month (SGD 6,200 per month in financial services). From 1 January 2027: from SGD 6,000 per month (SGD 6,600 per month in financial services). These starting figures are for candidates aged 23 years or under and rise with age.
+- Last checked: 2026-11-25 (length of stay, income requirement)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/employment-pass/)
 
 #### [Overseas Networks & Expertise Pass](https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass)
 
 - Intro: Top talent in business, arts and culture, sports, science and technology, and academia and research.
-- Length of Stay: 5 years and renewable
-- Requirement: Earn a fixed monthly salary of at least $30,000 within the last 1 year.
+- Length of Stay: Up to 5 years initially, with renewals of 5 years each.
+- Income Requirement: For current or last employment, at least SGD 30,000 per month in fixed salary for the 12 months immediately before applying. For a new job, at least SGD 30,000 per month in fixed salary at an established Singapore company. An outstanding-achievements route is also available.
+- Last checked: 2026-11-24 (length of stay, income requirement)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/overseas-networks--expertise-pass/)
 
 #### [Personalised Employment Pass](https://www.mom.gov.sg/passes-and-permits/personalised-employment-pass)
 
 - Intro: The Personalised Employment Pass is for high-earning Employment Pass holders and overseas foreign professionals. It is not tied to an employer and offers greater flexibility than an Employment Pass.
-- Length of Stay: 2 years
+- Length of Stay: Up to 3 years
+- Income Requirement: Fixed salary of at least SGD 22,500 per month.
+- Last checked: 2026-11-24 (length of stay, income requirement)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/personalised-employment-pass/)
 
 #### [S Pass](https://www.mom.gov.sg/passes-and-permits/s-pass)
 
-- Intro: The S Pass allows mid-level skilled staff to work in Singapore. Candidates need to earn at least $3150 a month and have the relevant qualifications and work experience.
-- Length of Stay: 2 year
+- Intro: The S Pass allows mid-level skilled staff to work in Singapore.
+- Length of Stay: Up to 2 years initially and up to 3 years on renewal.
 - [Point Calculator](https://www.mom.gov.sg/eservices/services/employment-s-pass-self-assessment-tool)
+- Income Requirement: For new applications before 1 January 2027: from SGD 3,300 per month (SGD 3,800 per month in financial services). From 1 January 2027: from SGD 3,600 per month (SGD 4,000 per month in financial services). These starting figures are for candidates aged 23 years or under and rise with age.
+- Last checked: 2026-11-25 (length of stay, income requirement)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/s-pass/)
 
 ### Sweden
 
@@ -236,9 +256,12 @@ Industry, who possess professional experience and technical skills.
 - Intro: You can apply for a Tier 2 (General) visa if: 
     1. you’ve been offered a skilled job in the UK; 
     2. you’re from outside the European Economic Area (EEA) and Switzerland
-- Length of Stay: a maximum of 5 years and 14 days
+- Length of Stay: Up to 5 years before you need to extend.
 - [Point Document](https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance)
 - Minimum Points: 70
+- Income Requirement: Usually at least GBP 41,700 per year or the occupation’s going rate, whichever is higher. Lower thresholds apply for some applicants.
+- Last checked: 2026-11-23 (length of stay, income requirement)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/united-kingdom/general-work-visa-tier-2/)
 
 #### [Global Talent visa](https://www.gov.uk/global-talent)
 
@@ -246,12 +269,17 @@ Industry, who possess professional experience and technical skills.
     1. academia or research
     2. arts and culture
     3. digital technology
-- Length of Stay: 5 years at a time, there’s no limit to how long you can stay in the UK in total, but you will need to renew (‘extend’) your visa when it expires. Each extension can last from 1 to 5 years - you choose how long you want the extension to be.
+- Length of Stay: Up to 5 years at a time, with no limit on total stay. Each extension can be 1 year to 5 years.
+- Last checked: 2026-11-23 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/united-kingdom/global-talent-visa/)
 
-#### [Scale-up Worker visa](https://www.gov.uk/scale-up-worker-visa/your-job)
+#### [Scale-up Worker visa](https://www.gov.uk/scale-up-worker-visa)
 
 - Intro: A Scale-up Worker visa allows you to come to the UK to do an eligible job for a fast-growing UK business (sometimes called a ‘scale-up business’).
-- Length of Stay: 2 years
+- Length of Stay: 2 years on the sponsored route and 3 years for each successful unsponsored application.
+- Income Requirement: On the sponsored route, at least GBP 39,100 per year or the occupation’s going rate, whichever is higher.
+- Last checked: 2026-11-25 (length of stay, income requirement)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/united-kingdom/scale-up-worker-visa/)
 
 ### US
 
