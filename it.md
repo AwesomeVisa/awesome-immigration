@@ -35,10 +35,12 @@
 
 ### Singapore
 
-#### [Tech.Pass](http://edb.gov.sg/en/incentives-and-programmes/incentives-and-facilitation-programmes/tech-pass.html)
+#### [Tech.Pass](https://www.edb.gov.sg/en/how-we-help/incentives-and-facilitation/tech-pass)
 
 - Intro: Tech.Pass is a visa that allows established tech entrepreneurs, leaders or technical experts from around the world to come to Singapore to perform frontier and disruptive innovations.
-- Length of Stay: 2 Years
+- Length of Stay: 2 years initially
+- Last checked: 2026-11-25 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/techpass/)
 
 ### Taiwan
 

@@ -13,6 +13,8 @@
 
 - Intro: You must practise your profession or business activities in Québec, alone or with others, with or without paid help. You must have at least two years of self-employment experience in the profession or trade you intend to practise in Québec.
 - Minimum Net Worth: CDN$100,000
+- Last checked: 2026-11-24 (official link)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/immigrate-to-qubec-as-a-self-employed-worker/)
 
 ### Finland
 

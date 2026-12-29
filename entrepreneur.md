@@ -8,21 +8,29 @@
 - Length of Stay: Up to 4 years and 3 months
 - [Point Calculator](https://immi.homeaffairs.gov.au/help-support/departmental-forms/online-forms/points-calculator)
 - Minimum Points: 65
+- Status: This route closed to new applications on 2024-07-31
+- Last checked: 2026-11-24 (status)
 
 #### [Business Innovation and Investment (permanent) visa (subclass 888)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/business-innovation-and-investment-888/)
 
 - Intro: For entrepreneurs, investors and business owners to continue their activity in Australia.
 - Length of Stay: Permanently
+- Status: The Business Innovation and Investment Program closed to new applications on 2024-07-31. Eligible subclass 188 visa holders can still apply for this permanent visa.
+- Last checked: 2026-11-25 (status)
 
-#### [Investor visa (subclass 891)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/investor-891)
+#### [Investor visa (subclass 891)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/repealed-visas/investor-subclass-891-visa)
 
 - Intro: This visa is for people who undertake business and investment activities in Australia. It allows you to stay in Australia indefinitely. To apply as a primary applicant, you must have a qualifying visa granted on a particular basis.
+- Status: This route closed to new applications on 2025-03-22
+- Last checked: 2026-11-25 (status)
 
 ### Canada
 
 #### [Start-up Visa](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html)
 
 - Intro: Immigrate by starting a business and creating jobs
+- Status: This route paused new applications on 2026-06-30
+- Last checked: 2026-11-24 (status)
 
 ### Finland
 
@@ -57,13 +65,17 @@
 - Length of Stay: Indefinitely
 - [Point Calculator](https://www.mbie.govt.nz/immigration-and-tourism/immigration/immigration-consultations/future-of-the-skilled-migrant-category/simplified-points-system-in-depth)
 - Minimum Points: 120
+- Last checked: 2026-11-24 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/new-zealand/entrepreneur-resident-visa/)
 
 ### Singapore
 
 #### [EntrePass](https://www.mom.gov.sg/passes-and-permits/entrepass)
 
 - Intro: The EntrePass allows eligible foreigners to start and operate a new business in Singapore.
-- Length of Stay: 1 year (new pass), 2 years (subsequent)
+- Length of Stay: Up to 1 year for the first pass and first renewal, and up to 2 years for later renewals.
+- Last checked: 2026-11-25 (length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/singapore/entrepass/)
 
 ### UAE
 
@@ -82,6 +94,8 @@
     2. you’re from outside the European Economic Area (EEA) and Switzerland
     3. you meet the other eligibility requirements
 - Length of Stay: 2 years
+- Status: This route closed to new applications on 2023-07-13
+- Last checked: 2026-11-24 (status)
 
 #### [Investor visa (Tier 1)](https://www.gov.uk/tier-1-investor)
 
@@ -91,3 +105,5 @@
     2. you meet the other eligibility requirements
 
 - Length of Stay: 5 years and 4 months.
+- Status: This route closed to new applications on 2022-02-17
+- Last checked: 2026-11-24 (status)
