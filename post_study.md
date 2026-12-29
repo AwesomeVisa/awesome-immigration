@@ -9,6 +9,13 @@
 - Status: This route closed to new applications on 2024-07-01
 - Last checked: 2026-11-24 (status)
 
+#### [Temporary Graduate visa (subclass 485)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485)
+
+- Intro: A temporary visa that allows international students to live, study and work after finishing their studies.
+- Length of Stay: Up to 18 months in Post-Vocational Education Work. Usually 2 years to 3 years in Post-Higher Education Work, depending on your qualification. 1 year to 2 years in the second Post-Higher Education Work stream, depending on where you studied and lived and your degree.
+- Last checked: 2026-11-25 (intro, length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/temporary-graduate-visa-subclass-485/)
+
 ### Canada
 
 #### [Post-Graduation Work Permit Program (PGWPP)](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html)
@@ -51,3 +58,12 @@
 - Length of Stay: Up to 3 years depending on your studies, or up to 4 years for eligible Indian PhD graduates.
 - Last checked: 2026-11-24 (length of stay)
 - AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/new-zealand/post-study-work-visa/)
+
+### UK
+
+#### [Graduate visa](https://www.gov.uk/graduate-visa)
+
+- Intro: Your education provider must confirm that you completed an eligible UK course on a Student visa.
+- Length of Stay: 24 months if you apply on or before 31 December 2026, 18 months if you apply on or after 1 January 2027, or 3 years for a PhD or other doctoral qualification.
+- Last checked: 2026-11-24 (intro, length of stay)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/united-kingdom/graduate-visa/)

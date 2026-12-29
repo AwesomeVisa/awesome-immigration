@@ -10,7 +10,7 @@
 
 ---
 
-__This list is built to provide convenience for those who aim to immigrate to other countries. By far, there are 102 visas in 8 categories. All information is extracted from the official immigration sites of the following countries.__
+__This list is built to provide convenience for those who aim to immigrate to other countries. By far, there are 120 visas in 9 categories. All information is extracted from the official immigration sites of the following countries.__
 
 1. If you find any inaccurate information, please [add a pull request](https://github.com/AwesomeVisa/awesome-immigration/pulls).
 
@@ -24,15 +24,15 @@ __This list is built to provide convenience for those who aim to immigrate to ot
   
 - [Entrepreneur Visas (9-13)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/entrepreneur.md) 🇦🇺🇨🇦🇫🇮🇯🇵🇳🇱🇳🇿🇸🇬🇦🇪🇬🇧
 
-- [Job Seeker Visas (10-12)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/jobseeker.md) 🇨🇿🇨🇦🇩🇪🇭🇰🇯🇵🇳🇱🇵🇹🇸🇬🇸🇪🇬🇧
+- [Job Seeker Visas (9-11)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/jobseeker.md) 🇨🇦🇩🇪🇭🇰🇯🇵🇳🇱🇵🇹🇸🇬🇸🇪🇬🇧
 
-- [Post Study Visas (5-6)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/post_study.md) 🇦🇺🇨🇦🇭🇰🇳🇱🇳🇿
+- [Post Study Visas (6-8)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/post_study.md) 🇦🇺🇨🇦🇭🇰🇳🇱🇳🇿🇬🇧
 
 - [Retirement Visa (4-4)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/retirement.md) 🇲🇾🇵🇹🇹🇭🇦🇪
 
 - [Self-employment Visas (9-9)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/self_employment.md) 🇧🇪🇨🇦🇫🇮🇫🇷🇩🇪🇮🇹🇳🇱🇳🇴🇦🇪
 
-- [Skilled Migrant Visas (17-39)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/skilled.md) 🇦🇺🇨🇦🇩🇰🇫🇮🇩🇪🇭🇰🇯🇵🇮🇪🇲🇴🇳🇱🇳🇿🇳🇴🇸🇬🇸🇪🇦🇪🇬🇧🇺🇸
+- [Skilled Migrant Visas (17-46)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/skilled.md) 🇦🇺🇨🇦🇩🇰🇫🇮🇩🇪🇭🇰🇯🇵🇮🇪🇲🇴🇳🇱🇳🇿🇳🇴🇸🇬🇸🇪🇦🇪🇬🇧🇺🇸
 
 - [Working Holiday Visa (7-9)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/whv.md) 🇦🇺🇨🇦🇯🇵🇳🇿🇸🇬🇰🇷🇬🇧
 

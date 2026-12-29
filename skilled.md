@@ -20,6 +20,26 @@
 - Last checked: 2026-11-25 (length of stay, minimum points)
 - AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/skilled-nominated-visa-subclass-190/)
 
+#### [National Innovation visa (subclass 858)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858)
+
+- Intro: An invitation-only permanent visa for people with internationally recognised exceptional achievement.
+- Last checked: 2026-11-24 (intro)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/national-innovation-visa-subclass-858/)
+
+#### [Skilled Work Regional (Provisional) visa (subclass 491)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491)
+
+- Intro: Live, work and study in designated regional areas of Australia.
+- Length of Stay: 5 years
+- Minimum Points: 65 points
+- Last checked: 2026-11-25 (intro, length of stay, minimum points)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/skilled-work-regional-provisional-visa-subclass-491/)
+
+#### [Skills in Demand visa (subclass 482)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482)
+
+- Intro: A temporary employer-sponsored work visa for suitably skilled workers.
+- Last checked: 2026-11-24 (intro)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/australia/skills-in-demand-visa-subclass-482/)
+
 ### Canada
 
 #### [Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html)
@@ -37,6 +57,18 @@
 - Length of Stay: Permanently
 - Last checked: 2026-11-24 (official link)
 - AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/quebec-selected-skilled-workers/)
+
+#### [Provincial Nominee Program](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html)
+
+- Intro: A route to permanent residence for people nominated by a province or territory where they intend to live.
+- Last checked: 2026-11-24 (intro)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/provincial-nominee-program/)
+
+#### [Atlantic Immigration Program](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration.html)
+
+- Intro: A route to permanent residence for skilled foreign workers and international graduates of Canadian institutions with a job offer from a designated employer in Atlantic Canada.
+- Last checked: 2026-11-24 (intro)
+- AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/canada/atlantic-immigration-program/)
 
 ### Denmark
 
@@ -253,14 +285,11 @@ Industry, who possess professional experience and technical skills.
 
 #### [General work visa (Tier 2)](https://www.gov.uk/skilled-worker-visa)
 
-- Intro: You can apply for a Tier 2 (General) visa if: 
-    1. you’ve been offered a skilled job in the UK; 
-    2. you’re from outside the European Economic Area (EEA) and Switzerland
+- Intro: The Skilled Worker visa lets you work in an eligible job with a Home Office-approved employer.
 - Length of Stay: Up to 5 years before you need to extend.
 - [Point Document](https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance)
-- Minimum Points: 70
 - Income Requirement: Usually at least GBP 41,700 per year or the occupation’s going rate, whichever is higher. Lower thresholds apply for some applicants.
-- Last checked: 2026-11-23 (length of stay, income requirement)
+- Last checked: 2026-11-23 (intro, length of stay, income requirement)
 - AwesomeVisa: [Visa guide](https://awesomevisa.com/visas/united-kingdom/general-work-visa-tier-2/)
 
 #### [Global Talent visa](https://www.gov.uk/global-talent)
