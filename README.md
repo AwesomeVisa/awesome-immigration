@@ -148,7 +148,8 @@ __This list is built to provide convenience for those who aim to immigrate to ot
    3. Birth certificate
    4. Job certificate
    5. Bank statement
-   6. Other documents as required by a specific visa
+   6. Visa photo in the exact size the destination requires (e.g. 35x45 mm for Schengen, 2x2 in for the US), see [Passport Photo](https://z-ax.com/passportphoto/) (Android, size templates by country)
+   7. Other documents as required by a specific visa
 
 5. Find a suitable job if needed
 
