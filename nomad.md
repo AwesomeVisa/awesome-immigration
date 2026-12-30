@@ -92,3 +92,4 @@
 
 - Intro: This visa is intended for nationals of third countries who travel to Spain to carry out a remote work or professional activity for companies located outside the national territory, through the exclusive use of computer, telematics and telecommunication media and systems.
 - Length of Stay: 1 year, and you can convert to Telework Resident Permit to stay up to 3 years
+- Financial requirement: 200% of Spain's statutory minimum wage (SMI) for the main applicant (+75% SMI for the first dependant, +25% SMI per additional dependant). Under [Royal Decree 1013/2026 (BOE-A-2026-24189)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189), effective January 1, 2027, the statutory SMI is €1,286/month (14 payments) / €18,004/year (200% = €2,572/month on the monthly base or €36,008/year, i.e., ~€3,000.67/month prorated over 12 payments; check the competent consulate or UGE for applicable calculation). (Last checked: 2026-12-30)

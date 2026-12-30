@@ -10,7 +10,7 @@
 
 ---
 
-__This list is built to provide convenience for those who aim to immigrate to other countries. By far, there are 102 visas in 8 categories. All information is extracted from the official immigration sites of the following countries.__
+__This list is built to provide convenience for those who aim to immigrate to other countries. By far, there are 103 visas in 8 categories. All information is extracted from the official immigration sites of the following countries.__
 
 1. If you find any inaccurate information, please [add a pull request](https://github.com/AwesomeVisa/awesome-immigration/pulls).
 
@@ -22,7 +22,7 @@ __This list is built to provide convenience for those who aim to immigrate to ot
 
 - [Digital Nomad Visas (12-12)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/nomad.md) 🇦🇱🇦🇲🇨🇾🇨🇷🇪🇪🇭🇺🇯🇵🇱🇻🇲🇹🇷🇴🇰🇷🇪🇸
   
-- [Entrepreneur Visas (9-13)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/entrepreneur.md) 🇦🇺🇨🇦🇫🇮🇯🇵🇳🇱🇳🇿🇸🇬🇦🇪🇬🇧
+- [Entrepreneur Visas (9-14)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/entrepreneur.md) 🇦🇺🇨🇦🇫🇮🇯🇵🇳🇱🇳🇿🇸🇬🇦🇪🇬🇧
 
 - [Job Seeker Visas (10-12)](https://github.com/AwesomeVisa/awesome-immigration/blob/master/jobseeker.md) 🇨🇿🇨🇦🇩🇪🇭🇰🇯🇵🇳🇱🇵🇹🇸🇬🇸🇪🇬🇧
 

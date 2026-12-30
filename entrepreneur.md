@@ -44,6 +44,10 @@
 
 ### Japan
 
+#### [Business Manager (経営・管理)](https://www.moj.go.jp/isa/applications/resources/10_00237.html)
+
+- Intro: Status of residence for operating or managing a business in Japan. Under the Immigration Services Agency (ISA) criteria effective October 16, 2025, new applicants must meet ¥30 million paid-in capital/investment, employ at least 1 qualifying full-time resident employee (Japanese national, Permanent Resident, Spouse/Child of Japanese/PR, or Long-Term Resident), demonstrate Japanese proficiency equivalent to B2 (e.g. JLPT N2) by the applicant or full-time employee, hold a relevant master's/doctoral/professional degree or 3+ years of management experience, secure a dedicated physical office, and obtain an independent business plan evaluation by a certified SME consultant, CPA, or tax accountant. (Last checked: 2026-12-30; [ISA summary PDF](https://www.moj.go.jp/isa/content/001448584.pdf))
+
 #### [Advanced business management activities](https://www.moj.go.jp/ENGLISH/m_hisho06_00043.html)
 
 - Intro: Activities of engaging in the operation or management of a public or private organization in Japan.
