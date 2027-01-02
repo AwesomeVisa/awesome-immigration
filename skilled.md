@@ -47,7 +47,7 @@
 
 #### [The Pay Limit Scheme](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Pay-limit-scheme)
 
-- Intro: You have been offered a job in Denmark with a salary of DKK 487,000 or higher.
+- Intro: You have been offered a job in Denmark with an annual salary of at least DKK 552,000 (2026 threshold; adjusted annually on 1 January).
 - Length of Stay: 4 years
 
 #### [The Positive List for People with a Higher Education](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education)
@@ -91,9 +91,8 @@
 
 #### [Quality Migrant](https://www.immd.gov.hk/eng/services/visas/quality_migrant_admission_scheme.html)
 
-- Intro: It seeks to attract( highly skilled or talented persons to settle in Hong Kong in order to enhance Hong Kong's economic competitiveness.
-- [Point Calculator](https://www.immd.gov.hk/eng/services/visas/quality-migrant-admission/self-assessment-tool.html)
-- Minimum Points: 80
+- Intro: It seeks to attract highly skilled or talented persons to settle in Hong Kong in order to enhance Hong Kong's economic competitiveness. Under the revised General Points Test, applicants must meet at least 6 out of 12 assessment criteria across age, academic qualifications, language, work experience, annual income, and business ownership.
+- Length of Stay: 36 months (initial stay under General Points Test)
 
 #### [Technology Talent Admission Scheme (TechTAS)](https://www.immd.gov.hk/eng/services/visas/TECHTAS.html)
 
@@ -184,7 +183,7 @@ Industry, who possess professional experience and technical skills.
 
 #### [Employment Pass](https://www.mom.gov.sg/passes-and-permits/employment-pass)
 
-- Intro: The Employment Pass allows foreign professionals, managers and executives to work in Singapore.
+- Intro: The Employment Pass allows foreign professionals, managers and executives to work in Singapore. Candidates must meet both the qualifying salary threshold below and score at least 40 points under the COMPASS framework.
 - Length of Stay: Up to 2 years initially or 3 years on renewal. Eligible experienced tech professionals can get up to 5 years initially.
 - [Point Calculator](https://www.mom.gov.sg/eservices/services/employment-s-pass-self-assessment-tool)
 - Income Requirement: For new applications before 1 January 2027: from SGD 5,600 per month (SGD 6,200 per month in financial services). From 1 January 2027: from SGD 6,000 per month (SGD 6,600 per month in financial services). These starting figures are for candidates aged 23 years or under and rise with age.
@@ -251,11 +250,9 @@ Industry, who possess professional experience and technical skills.
 
 ### UK
 
-#### [General work visa (Tier 2)](https://www.gov.uk/skilled-worker-visa)
+#### [Skilled Worker visa (formerly Tier 2 General)](https://www.gov.uk/skilled-worker-visa)
 
-- Intro: You can apply for a Tier 2 (General) visa if: 
-    1. you’ve been offered a skilled job in the UK; 
-    2. you’re from outside the European Economic Area (EEA) and Switzerland
+- Intro: Replaced the former Tier 2 (General) work visa. You can apply for a Skilled Worker visa if you have a job offer in an eligible occupation from a UK Home Office-approved sponsor and meet the salary and English language requirements.
 - Length of Stay: Up to 5 years before you need to extend.
 - [Point Document](https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance)
 - Minimum Points: 70
